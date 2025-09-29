@@ -1,0 +1,260 @@
+//Файл с глобальными стилями, которые применяются ко всему сайту.
+//Здесь обычно задают:
+//html, body — размеры, шрифты, фон.
+//Общие отступы для секций.
+//Стили заголовков h1-h6, абзацев, ссылок.
+//Базовые кнопки или input-поля.
+
+
+
+.header__menu--link {
+    text-decoration: none;
+    color: var(--font-light);
+}
+
+ul {
+    list-style: none;
+}
+
+.header__menu--link:hover {
+    color: var(--button-green-color);
+}
+
+
+.market__trand--list {
+    
+    width: 1260px;
+    height: 187px;
+    display: flex;
+    gap: 24px;
+}
+
+
+.market__list--block {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    width: 297px;
+    height: 187px;
+    background-color: var(--header__list--item-half-white);
+    padding: 18px 22px 18px 22px;
+    border: 1px solid var(--header__list--item-half-white);
+    border-radius: 18px;
+
+}
+
+.market__block--header {
+    display: flex;
+    gap: 39px;
+}
+
+.market__header--main {
+    @include flex-between(center, space-between);
+    width: 167px;
+    height: 50px;
+}
+
+.market__block--footer {
+    @include flex-between(center, space-between);
+    gap: 9px;
+}
+
+.footer__price--item {
+    color: var(--font-light);
+    @include font('Roboto', 24px, 500, 100%, 0%);
+}
+
+.footer__ptice--persent {
+    color: var(--futures-header-color-text);
+    @include font('Roboto', 18px, 500, 160%, 0%);
+}
+
+.market__list--line {
+    width: 258px;
+    height: 1px;
+    color: var(--market-list-line);
+}
+
+.futures__list--kard {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 30px 30px 28px;
+    width: 296px;
+    height: 343px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 18px;
+}
+
+.header__list--components li a {
+    list-style: none;
+    color: var(--font-grey);
+    text-decoration: none;
+    font-family: 'Roboto';
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+// Таблица
+
+
+.market__update--block {
+    display: flex;
+    gap: 52px;
+    width: 100%;
+    height: 62.38px;
+    padding: 9.19px 10px 9.19px 30px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+}
+
+.market__block--item-1 {
+    @include flex-between(center, unset);
+    width: 483px;
+    height: 44px;
+}
+
+
+.market__number--currency {
+    @include flex-between(center, unset);
+    width: 309px;
+    height: 44px;
+    gap: 22px;
+}
+
+.market__item--number {
+    width: 74px;
+    height: 32px;
+}
+
+.market__currency--name {
+    @include flex-between(center, unset);
+    gap: 12px;
+}
+
+.market__currency--name p {
+    color: var(--font-grey);
+    @include font('Roboto', 16px, 400, 100%, 0%);
+}
+
+
+//2 блок таблицы
+
+
+.market__block--item-2 {
+    @include flex-between(center, unset);
+    width: 686px;
+    height: 40px;
+}
+
+.market__item--price {
+    @include flex-between(center, unset);
+    width: 189px;
+    height: 32px;
+}
+
+.market__item--change {
+    @include flex-between(center, unset);
+    width: 162px;
+    height: 32px;
+}
+
+.market__item--stats {
+    width: 215px;
+    height: 40px;
+}
+
+
+.market__item--stats img {
+    width: 76px;
+    height: 40.49px;
+}
+
+.market__item--button {
+    width: 92px;
+    height: 32px;
+    border-radius: 10px;
+    color: var(--main-background-color-white);
+    border: 0;
+    background-color: rgba(15, 174, 150, 1);
+    
+    @include font('Raleway', 16px, 600, 24px, 0%);
+}
+
+.GetStarted__info--item {
+    display: flex;
+    gap: 21px;
+    width: 100%;
+    height: 128px;
+    padding: 10px 74px 20px 20px;
+    background-color: var(--header__list--item-half-white);
+    border-radius: 18px;
+}
+
+.aboutCryptocurency__block-1 {
+    display: flex;
+    gap: 26px;
+    width: 100%;
+    height: 391px;
+}
+
+
+.aboutCryptocurency__block--collab {
+    display: flex;
+    justify-content: space-between;
+    width: 618px;
+    height: 391px;
+}
+
+.aboutCryptocurency__block__window {
+    width: 296px;
+    height: 391px;
+    background-color: var(--header__list--item-half-white);
+    border-radius: 18px;
+}
+
+.aboutCryptocurency__block__window2 {
+    padding: 20px;
+}
+
+.aboutCryptocurency__block__window2 h2 {
+    color: var(--main-background-color-white);
+    margin: 0;
+    @include font('Raleway', 16px, 600, 24px, 0%);
+}
+
+.aboutCryptocurency__block__window2 p {
+    color: var(--font-grey);
+    margin: 0;
+    @include font('Roboto', 14px, 400, 22px, 0%);
+}
+
+.aboutCryptocurency__header--block {
+    text-align: center;
+    width: 95px;
+    height: 22px;
+    background-color: var(--aboutCryptocurency-header-block-color);
+}
+
+.aboutCryptocurency__block__window1 img {
+    border-radius: 19px;
+    border: none;
+}
+
+
+.footer {
+    @include flex-between(center, space-between);
+    width: 100%;
+    height: 297px;
+    padding: 0 90px 0 90px;
+    margin-top: 228px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer__services--block {
+    display: flex;
+}
+
+
+
+

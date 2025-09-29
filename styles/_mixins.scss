@@ -1,0 +1,36 @@
+//Файл с миксинами — переиспользуемыми блоками кода.
+//Например:
+//@mixin flex-center {
+ // display: flex;
+ // justify-content: center;
+  //align-items: center;
+//}
+
+//@mixin transition($time: 0.3s) {
+//  transition: all $time ease;
+//}
+//И потом использовать так:
+//.button {
+//  @include flex-center;
+//  @include transition(0.2s);
+//}
+
+@mixin flex-centers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin font($family, $size, $weight: 400, $line: normal, $spacing: normal) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line;
+  letter-spacing: $spacing;
+  font-family: $family, sans-serif;
+}
+
+@mixin flex-between($items: center, $content: space-between) {
+  display: flex;
+  align-items: $items;
+  justify-content: $content;
+}
